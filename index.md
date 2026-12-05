@@ -1,5 +1,9 @@
 ## Wouter Groote web exercise
 
+[Home](./) | [About Me](./about.html)
+
+---
+
 ### 1. Italics and Bold
 
 Writing in Markdown is _not_ that hard!
